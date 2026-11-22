@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Study Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Sidebar -->
+    <aside class="sidebar">
+
+        <h2>📚 StudyMate</h2>
+
+        <nav>
+            <a href="#dashboard" class="active">🏠 Dashboard</a>
+            <a href="#tasks">📝 My Tasks</a>
+            <a href="#timetable">📅 Timetable</a>
+            <a href="#timer">⏱ Focus Timer</a>
+            <a href="#progress">📊 Progress</a>
+        </nav>
+
+        <div class="sidebar-bottom">
+            <p>Stay Focused!</p>
+            <small>Small steps every day.</small>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Content -->
+    <main class="main-content">
+
+        <!-- Dashboard -->
+        <section id="dashboard">
+
+            <header>
+                <div>
+                    <h1>Welcome Back, Student! 👋</h1>
+                    <p>Plan your day and achieve your goals.</p>
+                </div>
+
+                <div class="date" id="currentDate"></div>
+            </header>
+
+            <!-- Statistics -->
+            <div class="stats">
+
+                <div class="card">
+                    <h3>Total Tasks</h3>
+                    <h2 id="totalTasks">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Completed Tasks</h3>
+                    <h2 id="completedTasks">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Pending Tasks</h3>
+                    <h2 id="pendingTasks">0</h2>
+                </div>
+
+                <div class="card">
+                    <h3>Completion</h3>
+                    <h2 id="completion">0%</h2>
+                </div>
+
+            </div>
+
+            <!-- Quote -->
+            <div class="quote">
+                <h2>💡 Daily Motivation</h2>
+                <p id="quoteText">
+                    Success is the sum of small efforts repeated every day.
+                </p>
+            </div>
+
+        </section>
+
+
+        <!-- Tasks Section -->
+        <section id="tasks">
+
+            <h2>📝 My Study Tasks</h2>
+
+            <div class="task-form">
+
+                <input type="text" id="taskInput"
+                    placeholder="Enter your study task">
+
+                <select id="subjectInput">
+                    <option value="DSA">DSA</option>
+                    <option value="DBMS">DBMS</option>
+                    <option value="JavaScript">JavaScript</option>
+                    <option value="HTML/CSS">HTML/CSS</option>
+                    <option value="Other">Other</option>
+                </select>
+
+                <input type="date" id="deadlineInput">
+
+                <button onclick="addTask()">Add Task</button>
+
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+
+        <!-- Timetable -->
+        <section id="timetable">
+
+            <h2>📅 Daily Study Timetable</h2>
+
+            <div class="table-container">
+
+                <table>
+
+                    <thead>
+                        <tr>
+                            <th>Time</th>
+                            <th>Subject</th>
+                            <th>Activity</th>
+                        </tr>
+                    </thead>
+
+                    <tbody>
+                        <tr>
+                            <td>7:00 AM</td>
+                            <td>DSA</td>
+                            <td>Problem Solving</td>
+                        </tr>
+
+                        <tr>
+                            <td>9:00 AM</td>
+                            <td>DBMS</td>
+                            <td>Concept Learning</td>
+                        </tr>
+
+                        <tr>
+                            <td>11:00 AM</td>
+                            <td>JavaScript</td>
+                            <td>Frontend Development</td>
+                        </tr>
+
+                        <tr>
+                            <td>4:00 PM</td>
+                            <td>Revision</td>
+                            <td>Practice Questions</td>
+                        </tr>
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </section>
+
+
+        <!-- Focus Timer -->
+        <section id="timer">
+
+            <h2>⏱ Pomodoro Focus Timer</h2>
+
+            <div class="timer-box">
+
+                <h1 id="timerDisplay">25:00</h1>
+
+                <p>Focus on your studies!</p>
+
+                <button onclick="startTimer()">Start</button>
+                <button onclick="pauseTimer()">Pause</button>
+                <button onclick="resetTimer()">Reset</button>
+
+            </div>
+
+        </section>
+
+
+        <!-- Progress -->
+        <section id="progress">
+
+            <h2>📊 Your Study Progress</h2>
+
+            <div class="progress-box">
+
+                <h3>Task Completion</h3>
+
+                <div class="progress-bar">
+                    <div id="progressFill"></div>
+                </div>
+
+                <p id="progressText">0% Completed</p>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 StudyMate | Student Study Planner</p>
+        </footer>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
